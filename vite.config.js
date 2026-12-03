@@ -13,9 +13,6 @@ export default defineConfig({
     commonjsOptions: {
       transformMixedEsModules: true
     },
-    define: {
-      global: {}
-    },
     rollupOptions: {
       external: [
         'contra'

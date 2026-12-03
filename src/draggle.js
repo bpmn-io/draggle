@@ -12,11 +12,6 @@ import {
   whichMouseButton
 } from './util';
 
-window.global ||= window;
-
-const doc = document;
-const docElement = doc.documentElement;
-
 const TOUCH_DRAG_DELAY = 400;
 const TOUCH_DRAG_THRESHOLD = 8;
 
@@ -45,6 +40,9 @@ function draggle(initialContainers = [], options = {}) {
     options = initialContainers;
     initialContainers = [];
   }
+
+  const doc = document;
+  const docElement = doc.documentElement;
 
   let _mirror, _source, _item, _offsetX, _offsetY, _moveX, _moveY, _initialSibling,
       _currentSibling, _copy, _renderTimer, _lastDropTarget, _grabbed,

@@ -25,14 +25,6 @@ export default [
     ...config,
     files: files.browser
   })),
-  {
-    files: [ 'src/**/*.js' ],
-    languageOptions: {
-      globals: {
-        global: 'readonly'
-      }
-    }
-  },
   ...bpmnIoPlugin.configs.node.map(config => ({
     ...config,
     files: files.build

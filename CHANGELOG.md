@@ -8,6 +8,9 @@ The draggle release history starts with version [4.0.0](#400). For a complete ch
 
 _**Note:** Yet to be released changes appear here._
 
+- `FIX`: make importing draggle free of DOM side effects, allowing usage in Web Workers and Node
+- `FIX`: no longer define `window.global`; polyfill it yourself if you rely on it
+
 ## 4.2.1
 
 - `FIX`: prevent secondary touches from starting drags ([#14](https://github.com/bpmn-io/draggle/pull/14))

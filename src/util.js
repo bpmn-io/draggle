@@ -56,8 +56,8 @@ const calculateOffset = (element) => {
  * @returns {number} - The scroll value.
  */
 const getScrollValue = (scrollProp, offsetProp) => {
-  if (typeof global[offsetProp] !== 'undefined') {
-    return global[offsetProp];
+  if (typeof window[offsetProp] !== 'undefined') {
+    return window[offsetProp];
   }
   if (document.documentElement.clientHeight) {
     return document.documentElement[scrollProp];
